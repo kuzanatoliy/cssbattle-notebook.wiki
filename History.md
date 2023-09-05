@@ -1,0 +1,23 @@
+[CN-1: improve accessibility of the play template](https://github.com/kuzanatoliy/cssbattle-notebook/issues/44) - Done
+
+[CN-2: add card to controls for battle/plays lists](https://github.com/kuzanatoliy/cssbattle-notebook/issues/45) - Done
+
+[CN-3: upgrade colors and css styles for templates](https://github.com/kuzanatoliy/cssbattle-notebook/issues/46) - Done
+
+[CN-4: set up canonical URLs for root files](https://github.com/kuzanatoliy/cssbattle-notebook/issues/47) - Done
+
+[CN-5: update header and footer part of the pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/49) - Done
+
+[CN-6: investigate how pages looks at on mobile/tablet devices ans solve next problems](https://github.com/kuzanatoliy/cssbattle-notebook/issues/50) - Done
+
+[CN-7: update copy/download controls](https://github.com/kuzanatoliy/cssbattle-notebook/issues/53) - Done
+
+[CN-8: avoid constant usage in not right files](https://github.com/kuzanatoliy/cssbattle-notebook/issues/54) - Done
+
+[CN-9: update text colors](https://github.com/kuzanatoliy/cssbattle-notebook/issues/57) - Done
+
+[CN-10: add readme file](https://github.com/kuzanatoliy/cssbattle-notebook/issues/58) - Done
+
+[CN-11: add back button](https://github.com/kuzanatoliy/cssbattle-notebook/issues/59) - Done
+
+[CN-12: dark mode](https://github.com/kuzanatoliy/cssbattle-notebook/issues/63) - Done
