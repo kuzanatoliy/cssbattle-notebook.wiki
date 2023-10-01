@@ -21,3 +21,11 @@
 [CN-11: add back button](https://github.com/kuzanatoliy/cssbattle-notebook/issues/59) - Done
 
 [CN-12: dark mode](https://github.com/kuzanatoliy/cssbattle-notebook/issues/63) - Done
+
+[CN-13: favicon](https://github.com/kuzanatoliy/cssbattle-notebook/issues/76)
+
+[CN-14: play preview on play page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/77)
+
+[CN-15: play previews on battle page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/78)
+
+[CN-16: battle preview on battle list page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/79)
