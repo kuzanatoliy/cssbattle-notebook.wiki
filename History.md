@@ -29,3 +29,5 @@
 [CN-15: play previews on battle page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/78)
 
 [CN-16: battle preview on battle list page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/79)
+
+[CN-17: fix preview for mobile & clean img styles](https://github.com/kuzanatoliy/cssbattle-notebook/issues/80)
