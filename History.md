@@ -31,3 +31,5 @@
 [CN-16: battle preview on battle list page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/79) - Closed
 
 [CN-17: fix preview for mobile & clean img styles](https://github.com/kuzanatoliy/cssbattle-notebook/issues/80) - Closed
+
+[CN-18: add preview to plays by open graph](https://github.com/kuzanatoliy/cssbattle-notebook/issues/83)
