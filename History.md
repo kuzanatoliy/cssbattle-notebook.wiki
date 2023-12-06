@@ -22,7 +22,7 @@
 
 [CN-12: dark mode](https://github.com/kuzanatoliy/cssbattle-notebook/issues/63) - Done
 
-[CN-13: favicon](https://github.com/kuzanatoliy/cssbattle-notebook/issues/76)
+[CN-13: favicon](https://github.com/kuzanatoliy/cssbattle-notebook/issues/76) - Done
 
 [CN-14: play preview on play page](https://github.com/kuzanatoliy/cssbattle-notebook/issues/77) - Closed
 
