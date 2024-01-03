@@ -35,3 +35,5 @@
 [CN-18: add preview to plays by open graph](https://github.com/kuzanatoliy/cssbattle-notebook/issues/83) - Done
 
 [CN-19: investigate ability auto cleaning up old branches](https://github.com/kuzanatoliy/cssbattle-notebook/issues/88) - Done
+
+[CN-20: remove year from footer](https://github.com/kuzanatoliy/cssbattle-notebook/issues/95)
