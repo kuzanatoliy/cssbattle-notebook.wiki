@@ -37,3 +37,5 @@
 [CN-19: investigate ability auto cleaning up old branches](https://github.com/kuzanatoliy/cssbattle-notebook/issues/88) - Done
 
 [CN-20: remove year from footer](https://github.com/kuzanatoliy/cssbattle-notebook/issues/95) - Done
+
+[CN-21: implement image loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/97)
