@@ -40,4 +40,4 @@
 
 [CN-21: implement image loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/97)
 
-[CN-22: fix minheight for mobile devices](https://github.com/kuzanatoliy/cssbattle-notebook/issues/98)
+[CN-22: fix minheight for mobile devices](https://github.com/kuzanatoliy/cssbattle-notebook/issues/98) - Done
