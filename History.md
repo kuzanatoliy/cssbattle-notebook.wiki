@@ -41,3 +41,7 @@
 [CN-21: implement image loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/97)
 
 [CN-22: fix minheight for mobile devices](https://github.com/kuzanatoliy/cssbattle-notebook/issues/98) - Done
+
+[CN-23: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/cssbattle-notebook/issues/101) - Done
+
+[CN-24: add lang attribute to html tag](https://github.com/kuzanatoliy/cssbattle-notebook/issues/111)
