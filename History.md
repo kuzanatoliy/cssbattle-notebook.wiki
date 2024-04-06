@@ -44,4 +44,6 @@
 
 [CN-23: Migrate pipelines to nodejs 20 and update dependencies](https://github.com/kuzanatoliy/cssbattle-notebook/issues/101) - Done
 
-[CN-24: add lang attribute to html tag](https://github.com/kuzanatoliy/cssbattle-notebook/issues/111)
+[CN-24: add lang attribute to html tag](https://github.com/kuzanatoliy/cssbattle-notebook/issues/111) - Done
+
+[CN-25: fix alert texts for image previews](https://github.com/kuzanatoliy/cssbattle-notebook/issues/115)
