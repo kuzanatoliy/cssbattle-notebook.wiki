@@ -48,7 +48,7 @@
 
 [CN-25: fix alert texts for image previews](https://github.com/kuzanatoliy/cssbattle-notebook/issues/115) - Done
 
-[CN-26: fix child ul into list of links on home and battles pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/119)
+[CN-26: fix child ul into list of links on home and battles pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/119) - Done
 
 [CN-27: minify html pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/120)
 
