@@ -57,3 +57,5 @@
 [CN-29: generate manifest.json](https://github.com/kuzanatoliy/cssbattle-notebook/issues/122)
 
 [CN-30: migrate application to more modern image format and store them locally](https://github.com/kuzanatoliy/cssbattle-notebook/issues/123)
+
+[CN-31: transform favicon into svg format](https://github.com/kuzanatoliy/cssbattle-notebook/issues/130)
