@@ -52,7 +52,7 @@
 
 [CN-27: minify html pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/120)
 
-[CN-28: specify theme color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/121)
+[CN-28: specify theme color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/121) - Done
 
 [CN-29: generate manifest.json](https://github.com/kuzanatoliy/cssbattle-notebook/issues/122)
 
