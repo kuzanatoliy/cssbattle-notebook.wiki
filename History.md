@@ -62,4 +62,4 @@
 
 [CN-32: add opens in external website description to move to play link](https://github.com/kuzanatoliy/cssbattle-notebook/issues/132) - Done
 
-[CN-33: fix hover color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/134)
+[CN-33: fix hover color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/134) - Done
