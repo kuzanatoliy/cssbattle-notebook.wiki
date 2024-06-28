@@ -58,8 +58,10 @@
 
 [CN-30: migrate application to more modern image format and store them locally](https://github.com/kuzanatoliy/cssbattle-notebook/issues/123)
 
-[CN-31: transform favicon into svg format](https://github.com/kuzanatoliy/cssbattle-notebook/issues/130)
+[CN-31: transform favicon into svg format](https://github.com/kuzanatoliy/cssbattle-notebook/issues/130) - Done
 
 [CN-32: add opens in external website description to move to play link](https://github.com/kuzanatoliy/cssbattle-notebook/issues/132) - Done
 
 [CN-33: fix hover color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/134) - Done
+
+[CN-34: add links to linkedin and github profiles](https://github.com/kuzanatoliy/cssbattle-notebook/issues/137)
