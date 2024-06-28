@@ -54,7 +54,7 @@
 
 [CN-28: specify theme color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/121) - Done
 
-[CN-29: generate manifest.json](https://github.com/kuzanatoliy/cssbattle-notebook/issues/122)
+[CN-29: generate manifest.json](https://github.com/kuzanatoliy/cssbattle-notebook/issues/122) - Done
 
 [CN-30: migrate application to more modern image format and store them locally](https://github.com/kuzanatoliy/cssbattle-notebook/issues/123)
 
