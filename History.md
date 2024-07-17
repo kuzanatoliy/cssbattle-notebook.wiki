@@ -65,3 +65,5 @@
 [CN-33: fix hover color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/134) - Done
 
 [CN-34: add links to linkedin and github profiles](https://github.com/kuzanatoliy/cssbattle-notebook/issues/137) - Done
+
+[CN-35: implement pipelines for AWS integration](https://github.com/kuzanatoliy/cssbattle-notebook/issues/144)
