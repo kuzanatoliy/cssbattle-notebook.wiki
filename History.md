@@ -68,4 +68,6 @@
 
 [CN-35: implement pipelines for AWS integration](https://github.com/kuzanatoliy/cssbattle-notebook/issues/144)
 
-[CN-36: use intersection observer for image lazy loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/145)
+[CN-36: use intersection observer for image lazy loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/145) - Done
+
+[CN-37: update cannonical urls](https://github.com/kuzanatoliy/cssbattle-notebook/issues/149) - Done
