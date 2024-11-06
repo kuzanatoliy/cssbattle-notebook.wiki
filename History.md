@@ -71,3 +71,5 @@
 [CN-36: use intersection observer for image lazy loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/145) - Done
 
 [CN-37: update cannonical urls](https://github.com/kuzanatoliy/cssbattle-notebook/issues/149) - Done
+
+[CN-38: environment](https://github.com/kuzanatoliy/cssbattle-notebook/issues/154)
