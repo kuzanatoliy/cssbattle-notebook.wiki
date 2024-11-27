@@ -38,7 +38,7 @@
 
 [CN-20: remove year from footer](https://github.com/kuzanatoliy/cssbattle-notebook/issues/95) - Done
 
-[CN-21: implement image loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/97)
+[CN-21: implement image loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/97) - Done
 
 [CN-22: fix minheight for mobile devices](https://github.com/kuzanatoliy/cssbattle-notebook/issues/98) - Done
 
@@ -50,7 +50,7 @@
 
 [CN-26: fix child ul into list of links on home and battles pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/119) - Done
 
-[CN-27: minify html pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/120)
+[CN-27: minify html pages](https://github.com/kuzanatoliy/cssbattle-notebook/issues/120) - Close
 
 [CN-28: specify theme color](https://github.com/kuzanatoliy/cssbattle-notebook/issues/121) - Done
 
