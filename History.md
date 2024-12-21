@@ -75,3 +75,5 @@
 [CN-38: environment](https://github.com/kuzanatoliy/cssbattle-notebook/issues/154) - Done
 
 [CN-39: implement local static server](https://github.com/kuzanatoliy/cssbattle-notebook/issues/158)
+
+[CN-40: use permissions for pipelines](https://github.com/kuzanatoliy/cssbattle-notebook/issues/159)
