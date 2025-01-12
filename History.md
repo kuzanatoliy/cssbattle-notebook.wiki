@@ -76,6 +76,6 @@
 
 [CN-39: implement local static server](https://github.com/kuzanatoliy/cssbattle-notebook/issues/158)
 
-[CN-40: use permissions for pipelines](https://github.com/kuzanatoliy/cssbattle-notebook/issues/159)
+[CN-40: use permissions for pipelines](https://github.com/kuzanatoliy/cssbattle-notebook/issues/159) - Done
 
-[CN-41: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/cssbattle-notebook/issues/161)
+[CN-41: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/cssbattle-notebook/issues/161) - Done
