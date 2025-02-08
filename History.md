@@ -79,3 +79,7 @@
 [CN-40: use permissions for pipelines](https://github.com/kuzanatoliy/cssbattle-notebook/issues/159) - Done
 
 [CN-41: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/cssbattle-notebook/issues/161) - Done
+
+[CN-42: add publishing to beget](https://github.com/kuzanatoliy/cssbattle-notebook/issues/167)
+
+[CN-43: add publishing to yandex object storage](https://github.com/kuzanatoliy/cssbattle-notebook/issues/168)
