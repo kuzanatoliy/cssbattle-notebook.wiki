@@ -80,6 +80,8 @@
 
 [CN-41: migrate to NodeJS 22.x](https://github.com/kuzanatoliy/cssbattle-notebook/issues/161) - Done
 
-[CN-42: add publishing to beget](https://github.com/kuzanatoliy/cssbattle-notebook/issues/167)
+[CN-42: add publishing to beget](https://github.com/kuzanatoliy/cssbattle-notebook/issues/167) - Done
 
 [CN-43: add publishing to yandex object storage](https://github.com/kuzanatoliy/cssbattle-notebook/issues/168)
+
+[CN-44: investigate apportunities for creation desktop and mobile application](https://github.com/kuzanatoliy/cssbattle-notebook/issues/171)
