@@ -85,3 +85,7 @@
 [CN-43: add publishing to yandex object storage](https://github.com/kuzanatoliy/cssbattle-notebook/issues/168)
 
 [CN-44: investigate apportunities for creation desktop and mobile application](https://github.com/kuzanatoliy/cssbattle-notebook/issues/171)
+
+[CN-45: investigate AXE CI/CD quality gates](https://github.com/kuzanatoliy/cssbattle-notebook/issues/172)
+
+[CN-46: integrate lighthouse tool in CI/CD](https://github.com/kuzanatoliy/cssbattle-notebook/issues/173)
