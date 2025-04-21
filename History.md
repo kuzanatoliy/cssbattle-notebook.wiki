@@ -91,3 +91,5 @@
 [CN-46: integrate lighthouse tool in CI/CD](https://github.com/kuzanatoliy/cssbattle-notebook/issues/173)
 
 [CN-47: Need to investigate and fix problem with sitemaps](https://github.com/kuzanatoliy/cssbattle-notebook/issues/177)
+
+[CN-48: stabilize cleaning pipeline](https://github.com/kuzanatoliy/cssbattle-notebook/issues/179)
