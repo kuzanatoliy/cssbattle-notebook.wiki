@@ -95,3 +95,6 @@
 [CN-48: stabilize cleaning pipeline](https://github.com/kuzanatoliy/cssbattle-notebook/issues/179)
 
 [CN-49: Analize documentation systems and try to integrate tasks and daily targets and plays to it](https://github.com/kuzanatoliy/cssbattle-notebook/issues/188)
+
+[CN-50: add deployment to google staff](https://github.com/kuzanatoliy/cssbattle-notebook/issues/191)
+
