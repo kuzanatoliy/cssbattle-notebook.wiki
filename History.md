@@ -98,3 +98,4 @@
 
 [CN-50: add deployment to google staff](https://github.com/kuzanatoliy/cssbattle-notebook/issues/191)
 
+[CN-51: 2026 year infrastructure update](https://github.com/kuzanatoliy/cssbattle-notebook/issues/195)
