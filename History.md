@@ -88,7 +88,7 @@
 
 [CN-45: investigate AXE CI/CD quality gates](https://github.com/kuzanatoliy/cssbattle-notebook/issues/172)
 
-[CN-46: integrate lighthouse tool in CI/CD](https://github.com/kuzanatoliy/cssbattle-notebook/issues/173)
+[CN-46: integrate lighthouse tool in CI/CD](https://github.com/kuzanatoliy/cssbattle-notebook/issues/173) - Done
 
 [CN-47: Need to investigate and fix problem with sitemaps](https://github.com/kuzanatoliy/cssbattle-notebook/issues/177)
 
