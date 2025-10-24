@@ -103,3 +103,5 @@
 [CN-52: back button on battle list is not demonstrated](https://github.com/kuzanatoliy/cssbattle-notebook/issues/196)
 
 [CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/197)
+
+[CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/199)
