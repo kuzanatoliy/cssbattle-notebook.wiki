@@ -82,9 +82,9 @@
 
 [CN-42: add publishing to beget](https://github.com/kuzanatoliy/cssbattle-notebook/issues/167) - Done
 
-[CN-43: add publishing to yandex object storage](https://github.com/kuzanatoliy/cssbattle-notebook/issues/168)
+[CN-43: add publishing to yandex object storage](https://github.com/kuzanatoliy/cssbattle-notebook/issues/168) - Done
 
-[CN-44: investigate apportunities for creation desktop and mobile application](https://github.com/kuzanatoliy/cssbattle-notebook/issues/171)
+[CN-44: investigate opportunities for creation desktop and mobile application](https://github.com/kuzanatoliy/cssbattle-notebook/issues/171)
 
 [CN-45: investigate AXE CI/CD quality gates](https://github.com/kuzanatoliy/cssbattle-notebook/issues/172) - Close
 
