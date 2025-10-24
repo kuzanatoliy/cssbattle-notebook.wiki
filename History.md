@@ -104,4 +104,4 @@
 
 [CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/197)
 
-[CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/199)
+[CN-54: update workflows with new nodejs(24.x) and actions versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/199)
