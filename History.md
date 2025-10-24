@@ -99,3 +99,7 @@
 [CN-50: add deployment to google staff](https://github.com/kuzanatoliy/cssbattle-notebook/issues/191)
 
 [CN-51: 2026 year infrastructure update](https://github.com/kuzanatoliy/cssbattle-notebook/issues/195)
+
+[CN-52: back button on battle list is not demonstrated](https://github.com/kuzanatoliy/cssbattle-notebook/issues/196)
+
+[CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/197)
