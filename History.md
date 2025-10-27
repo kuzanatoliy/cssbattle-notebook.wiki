@@ -106,4 +106,4 @@
 
 [CN-54: update workflows with new nodejs(24.x) and actions versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/199)
 
-[CN-54: update workflows with new nodejs(24.x) and actions versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/200)
+[CN-55: svg is loaded incorrect on yandex cloud](https://github.com/kuzanatoliy/cssbattle-notebook/issues/200)
