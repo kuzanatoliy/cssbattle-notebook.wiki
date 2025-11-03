@@ -100,12 +100,12 @@
 
 [CN-51: 2026 year infrastructure update](https://github.com/kuzanatoliy/cssbattle-notebook/issues/195)
 
-[CN-52: back button on battle list is not demonstrated](https://github.com/kuzanatoliy/cssbattle-notebook/issues/196)
+[CN-52: back button on battle list is not demonstrated](https://github.com/kuzanatoliy/cssbattle-notebook/issues/196) - Done
 
-[CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/197)
+[CN-53: wrong favicon in manifest.json for cloud published versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/197) - Done
 
 [CN-54: update workflows with new nodejs(24.x) and actions versions](https://github.com/kuzanatoliy/cssbattle-notebook/issues/199)
 
-[CN-55: svg is loaded incorrect on yandex cloud](https://github.com/kuzanatoliy/cssbattle-notebook/issues/200)
+[CN-55: svg is loaded incorrect on yandex cloud](https://github.com/kuzanatoliy/cssbattle-notebook/issues/200) - Done
 
-[CN-56: remove not valid artifacts (key.json)](https://github.com/kuzanatoliy/cssbattle-notebook/issues/201)
+[CN-56: remove not valid artifacts (key.json)](https://github.com/kuzanatoliy/cssbattle-notebook/issues/201) - Done
