@@ -109,3 +109,8 @@
 [CN-55: svg is loaded incorrect on yandex cloud](https://github.com/kuzanatoliy/cssbattle-notebook/issues/200) - Done
 
 [CN-56: remove not valid artifacts (key.json)](https://github.com/kuzanatoliy/cssbattle-notebook/issues/201) - Done
+
+[CN-57: clipboard functionality doesn't work on AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/205)
+
+[CN-58: hover almost not visible on dark theme](https://github.com/kuzanatoliy/cssbattle-notebook/issues/206)
+
