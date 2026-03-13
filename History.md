@@ -114,3 +114,4 @@
 
 [CN-58: hover almost not visible on dark theme](https://github.com/kuzanatoliy/cssbattle-notebook/issues/206)
 
+[CN-59: double check colors contrast](https://github.com/kuzanatoliy/cssbattle-notebook/issues/213)
