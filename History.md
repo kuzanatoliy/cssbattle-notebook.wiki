@@ -117,3 +117,5 @@
 [CN-59: double check colors contrast](https://github.com/kuzanatoliy/cssbattle-notebook/issues/213)
 
 [CN-60: update pipeline's artifacts](https://github.com/kuzanatoliy/cssbattle-notebook/issues/218)
+
+[CN-61: Add notifictation that clipboard doesn't work for AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/220)
