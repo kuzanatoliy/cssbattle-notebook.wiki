@@ -92,7 +92,7 @@
 
 [CN-47: Need to investigate and fix problem with sitemaps](https://github.com/kuzanatoliy/cssbattle-notebook/issues/177)
 
-[CN-48: stabilize cleaning pipeline](https://github.com/kuzanatoliy/cssbattle-notebook/issues/179)
+[CN-48: stabilize cleaning pipeline](https://github.com/kuzanatoliy/cssbattle-notebook/issues/179) - Done
 
 [CN-49: Analize documentation systems and try to integrate tasks and daily targets and plays to it](https://github.com/kuzanatoliy/cssbattle-notebook/issues/188)
 
@@ -110,12 +110,12 @@
 
 [CN-56: remove not valid artifacts (key.json)](https://github.com/kuzanatoliy/cssbattle-notebook/issues/201) - Done
 
-[CN-57: clipboard functionality doesn't work on AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/205)
+[CN-57: clipboard functionality doesn't work on AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/205) - Close
 
 [CN-58: hover almost not visible on dark theme](https://github.com/kuzanatoliy/cssbattle-notebook/issues/206)
 
 [CN-59: double check colors contrast](https://github.com/kuzanatoliy/cssbattle-notebook/issues/213)
 
-[CN-60: update pipeline's artifacts](https://github.com/kuzanatoliy/cssbattle-notebook/issues/218)
+[CN-60: update pipeline's artifacts](https://github.com/kuzanatoliy/cssbattle-notebook/issues/218) - Done
 
 [CN-61: Add notifictation that clipboard doesn't work for AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/220)
