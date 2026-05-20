@@ -115,3 +115,5 @@
 [CN-58: hover almost not visible on dark theme](https://github.com/kuzanatoliy/cssbattle-notebook/issues/206)
 
 [CN-59: double check colors contrast](https://github.com/kuzanatoliy/cssbattle-notebook/issues/213)
+
+[CN-60: update pipeline's artifacts](https://github.com/kuzanatoliy/cssbattle-notebook/issues/218)
