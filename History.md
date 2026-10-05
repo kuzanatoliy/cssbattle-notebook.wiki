@@ -66,7 +66,7 @@
 
 [CN-34: add links to linkedin and github profiles](https://github.com/kuzanatoliy/cssbattle-notebook/issues/137) - Done
 
-[CN-35: implement pipelines for AWS integration](https://github.com/kuzanatoliy/cssbattle-notebook/issues/144)
+[CN-35: implement pipelines for AWS integration](https://github.com/kuzanatoliy/cssbattle-notebook/issues/144) - Done
 
 [CN-36: use intersection observer for image lazy loading](https://github.com/kuzanatoliy/cssbattle-notebook/issues/145) - Done
 
