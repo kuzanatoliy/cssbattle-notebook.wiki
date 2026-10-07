@@ -118,8 +118,8 @@
 
 [CN-60: update pipeline's artifacts](https://github.com/kuzanatoliy/cssbattle-notebook/issues/218) - Done
 
-[CN-61: Add notifictation that clipboard doesn't work for AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/220)
+[CN-61: Add notifictation that clipboard doesn't work for AWS](https://github.com/kuzanatoliy/cssbattle-notebook/issues/220) - Done
 
 [CN-62: lighthouse pipeline should run each month](https://github.com/kuzanatoliy/cssbattle-notebook/issues/224) - Done
 
-[CN-63: server less / check service workers](https://github.com/kuzanatoliy/cssbattle-notebook/issues/231)
+[CN-63: server less / check service workers](https://github.com/kuzanatoliy/cssbattle-notebook/issues/231) - Done
